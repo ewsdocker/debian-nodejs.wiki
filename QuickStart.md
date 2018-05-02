@@ -10,9 +10,9 @@ Although downloading the **ewsdocer/debian-nodejs** docker _image_ to the local 
 
 will download the **latest** version to the docker _host_.  The following command
 
-    docker pull ewsdocker/debian-nodejs:1.1.3  
+    docker pull ewsdocker/debian-nodejs:0.0.1  
 
-will download the **1.1.3** version of the docker _image_, and the command  
+will download the **0.0.1** version of the docker _image_, and the command  
   
       docker pull ewsdocker/debian-nodejs:edge  
   
