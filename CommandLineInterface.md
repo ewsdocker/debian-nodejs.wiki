@@ -36,7 +36,9 @@ Once the container has been installed (only needs to be done one time for each r
                -it \
                --rm \
                --name=debian-nodejs-0.0.3 \
-           ewsdocker/debian-nodejs:0.0.3 /bin/bash  
+           ewsdocker/debian-nodejs:0.0.3  
+
+<b>Note:</b> This is the same <b>Docker</b> <i>run</i> command that would be executed using the application desktop, in the previous section.  
 
 </ul>  
 
