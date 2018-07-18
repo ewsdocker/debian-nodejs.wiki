@@ -1,9 +1,24 @@
 ## ewsdocker/debian-nodejs
 
 Dockerfile for the [Node.js](https://nodejs.org/) library in a Debian docker image.  
+
+
+<table>
+  <tr>
+    <th>NOTE</th>
+  </tr>
+  <tr>
+    <td>
+      <ul><b>ewsdocker/debian-nodejs</b> is designed to be used on a Linux system configured to support <b>Docker</b> <i>user namespace</i>s.  Refer to <a href="https://github.com/ewsdocker/ewsdocker.github.io/wiki/UserNS-Overview">ewsdocker Containers and Docker User Namespaces</a> for an overview and additional information.
+      </ul> 
+    </td>
+  </tr>
+</table>  
+
 ____  
 
-**Latest and Stable Versions.**  
+#### Docker Tags  
+
 
 <table>
   <thead>
