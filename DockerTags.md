@@ -5,44 +5,37 @@ The following table shows the relationship between the **tag** name, **branch** 
 <table>
   <thead>
     <tr>
-      <th colspan=5>Tags</th>
-    </tr>
-    <tr>
+      <th>Release</th>
       <th>Label</th>
-      <th>Docker</th>
-      <th>GitHubh</th>
-      <th>debian-base-gui</th>
-      <th>Node.js</th>
+      <th>Version</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>1.1.0</td>
-      <td>1.1.0</td>
-      <td>master</td>
-      <td>3.0.5</td>
-      <td>9.x</td>
+      <td colspan=3>&nbsp;</td>
     </tr>
     <tr>
+      <td><b>Edge</b></td>
       <td>edge</td>
-      <td>1.1.0</td>
-      <td>master</td>
-      <td>3.0.5</td>
-      <td>9.x</td>
+      <td>0.1.4</td>
     </tr>
     <tr>
+      <td><b>Latest</b></td>
       <td>latest</td>
-      <td>0.0.2</td>
-      <td>master</td>
-      <td>3.0.5</td>
-      <td>9.x</td>
+      <td>0.1.3</td>
     </tr>
     <tr>
-      <td>0.0.1</td>
-      <td>0.0.1</td>
-      <td>master</td>
-      <td>3.0.5</td>
-      <td>9.x</td>
+      <td colspan=3>&nbsp;</td>
+    </tr>
+    <tr>
+      <td><b>0.1.3</b></td>
+      <td>0.1.3</td>
+      <td>0.1.3</td>
+    </tr>
+    <tr>
+      <td><b>0.1.2</b></td>
+      <td>0.1.2</td>
+      <td>0.1.2</td>
     </tr>
   </tbody>
 </table>  

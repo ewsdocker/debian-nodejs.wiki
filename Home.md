@@ -1,6 +1,21 @@
-## ewsdocker/debian-nodejs
+## ewsdocker/debian-openjre
 
-Dockerfile for the [Node.js](https://nodejs.org/) library in a Debian docker image.  
+Dockerfile for the <i>Debian</i> <b>OpenJDK-JRE</b> library in a Debian docker image.  
+
+<table>
+  <tr>
+    <th colspan="3">NOTE</th>
+  </tr>
+  <tr>
+    <td>&nbsp;&nbsp;</td>
+    <td>
+      <ul><b>ewsdocker/debian-openjre</b> is designed to be used on a Linux system configured to support <b>Docker</b> <i>user namespace</i>s.  Refer to <a href="https://github.com/ewsdocker/ewsdocker.github.io/wiki/UserNS-Overview">ewsdocker Containers and Docker User Namespaces</a> for an overview and additional information.
+      </ul> 
+    </td>
+    <td>&nbsp;&nbsp;</td>
+  </tr>
+</table>  
+
 ____  
 
 **Latest and Stable Versions.**  
@@ -11,27 +26,21 @@ ____
       <th>Release</th>
       <th>Label</th>
       <th>Version</th>
-      <th>Date</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td colspan=4>&nbsp;</td>
+      <td colspan=3>&nbsp;</td>
     </tr>
     <tr>
-      <td><b>Edge</b></td>
-      <td>edge</td>
-      <td>0.1.0</td>
-      <td>2018-05-01</td>
+      <td><b>0.1.4</b></td>
+      <td>0.1.4</td>
+      <td>0.1.4</td>
     </tr>
     <tr>
       <td><b>Latest</b></td>
       <td>latest</td>
-      <td>0.0.2</td>
-      <td>2018-04-28</td>
-    </tr>
-    <tr>
-      <td colspan=4>&nbsp;</td>
+      <td>0.1.4</td>
     </tr>
   </tbody>
 </table>  
@@ -41,10 +50,6 @@ ____
 Other Docker versions (or tags) can be selected on the Docker [Tags](https://hub.docker.com/r/ewsdocker/debian-nodejs/tags/) page.  
 
 Details of the meaning of the docker tags, and what the image contains, are available at the [Docker Tags](https://github.com/ewsdocker/debian-nodejs/wiki/DockerTags) **Wiki** page.  
-____  
-## Overview  
-
-**ewsdocker/debian-nodejs** is a **Debian** docker image containing the latest [nodesource/distributions](https://github.com/nodesource/distributions) version of the [Node.js](https://nodejs.org/) library.  
 ____  
 
 [NEXT&nbsp;&nbsp;==>  Quick Start](https://github.com/ewsdocker/debian-nodejs/wiki/QuickStart)  
