@@ -4,7 +4,7 @@ The information on this page has been tailored to get the **ewsdocker/debian-nod
 
 ____  
 ### Downloading ewsdocker/debian-nodejs (optional)
-Although downloading the **ewsdocer/debian-nodejs** docker _image_ to the local docker _host_ is not required (it will be loaded automatically on the first run), it can be useful to pre-load the docker _image_ so there is no waiting when the need for the docker _container_ arises.  
+Although downloading the **ewsdocker/debian-nodejs** docker _image_ to the local docker _host_ is not required (it will be loaded automatically on the first run), it can be useful to pre-load the docker _image_ so there is no waiting when the need for the docker _container_ arises.  
 
     docker pull ewsdocker/debian-nodejs
 

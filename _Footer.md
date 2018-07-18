@@ -1,2 +1,2 @@
-Copyright (c) 2018. EarthWalk Software. Licensed under The Academic Free License, Version 3.0  
-(http://opensource.org/licenses/academic.php)    Last edited: 2018-05-01.
+Copyright (c) 2018. EarthWalk Software. Licensed under the GNU General Public License, GPL-3.0-or-later.  
+(http://www.gnu.org/licenses/)    Last edited: 2018-07-18.
