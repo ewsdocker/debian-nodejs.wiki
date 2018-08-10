@@ -17,44 +17,43 @@ Dockerfile for the [Node.js](https://nodejs.org/) library in a Debian docker ima
 
 ____  
 
-#### Docker Tags  
+**Docker Tags**  
 
 
 <table>
   <thead>
     <tr>
-      <th>Release</th>
-      <th>Label</th>
-      <th>Version</th>
+      <th>Docker Tag</th>
+      <th>Git Tag</th>
+      <th>debian-base-gui</th>
+      <th>Node.js</th>
     </tr>
   </thead>
   <tbody>
+    <tr><td colspan=4>&nbsp;</td></tr>
     <tr>
-      <td colspan=4>&nbsp;</td>
+      <th><b>Edge</b></th>
+      <th>9.5.4</th>
+      <th>9.5.1</th>
+      <th>9.x</th>
     </tr>
     <tr>
-      <td><b>Edge</b></td>
-      <td>edge</td>
-      <td>0.0.3</td>
+      <th><b>9.5.3</b></th>
+      <th>9.5.3</th>
+      <th>9.5.0</th>
+      <th>9.x</th>
     </tr>
+    <tr><td colspan=4>&nbsp;</td></tr>
     <tr>
-      <td><b>Latest</b></td>
-      <td>latest</td>
-      <td>0.0.2</td>
+      <th><b>0.0.3</b></th>
+      <th>0.0.3</th>
+      <th>3.0.9</th>
+      <th>9.x</th>
     </tr>
-    <tr>
-      <td colspan=4>&nbsp;</td>
-    </tr>
+    <tr><td colspan=4>&nbsp;</td></tr>
   </tbody>
 </table>  
 
-**docker pull** will pull the **latest** image by default.  
-
-The Docker **edge** tag is based on the GitHub **master** source, which is the development version, and most likely **unstable**.  
-
-Other Docker versions (or tags) can be selected on the Docker [Tags](https://hub.docker.com/r/ewsdocker/debian-nodejs/tags/) page.  
-
-Details of the meaning of the docker tags, and what the image contains, are available at the [Docker Tags](https://github.com/ewsdocker/debian-nodejs/wiki/DockerTags) **Wiki** page.  
 ____  
 ## Overview  
 

@@ -1,48 +1,51 @@
-### Quick Start
+**Quick Start**
 
 The information on this page has been tailored to get the **ewsdocker/debian-nodejs** container built as simply as possible.  
 
 ____  
-#### Downloading ewsdocker/debian-nodejs (optional)
 
-<ul>  
+**Installing ewsdocker/debian-nodejs**  
 
-Although downloading the **ewsdocker/debian-nodejs** docker _image_ to the local docker _host_ is not required (it will be loaded automatically on the first run), it can be useful to pre-load the docker _image_ so there is no waiting when the need for the docker _container_ arises.  
+The following scripts will download the selected **ewsdocker/debian-nodejs** image, create a container, setup and populate the directory structures, create the run-time scripts, and install the application's desktop file(s).  
 
-    docker pull ewsdocker/debian-nodejs
+The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
-will download the **latest** version to the docker _host_.  The following command
-
-    docker pull ewsdocker/debian-nodejs:0.0.1  
-
-will download the **0.0.1** version of the docker _image_, and the command  
+**ewsdocker/debian-nodejs:9.5.3**
   
-      docker pull ewsdocker/debian-nodejs:edge  
-  
-will download the **edge** version to the docker _host_.  
-
-</ul>  
+    docker run --rm \
+               -v ${HOME}/bin:/userbin \
+               -v ${HOME}/.local:/usrlocal \
+               -e LMS_BASE="${HOME}/.local" \
+               -v ${HOME}/.config/docker:/conf \
+               -v ${HOME}/.config/docker/debian-nodejs-9.5.3:/root \
+               --name=debian-nodejs-9.5.3 \
+           ewsdocker/debian-nodejs:9.5.3 lms-setup  
 
 ____  
-#### Displaying the container _version_ information.  
-<ul>  
 
-The following command 
+**Running the installed scripts**
 
-    docker run --rm ewsdocker/nodejs lms-version  
+After running the above command script, and using the settings indicated, the docker host directories, mapped as shown in the above tables, will be configured as follows:
 
-will display the image build information.  The output should look something like:
+ - the executable scripts have been copied to **~/bin**;  
+ - the application desktop file(s) have been copied to **~/.local/share/applications**, and are availablie in any _task bar_ menu;  
+ - the associated **debian-nodejs-"version"** executable script (shown below) will be found in **~/.local/bin**, and _should_ be customized with proper local volume names;  
 
-    docker run --rm ewsdocker/debian-nodejs lms-version  
-    2018-05-02 01:31:50,841 CRIT Set uid to user 0  
-    
-    Debian v. 9.4  
-    ewsdocker/debian-base:3.0.5 (debian-9.4), 2018-04-28 @ 20:30:22  
-    ewsdocker/debian-nodejs:0.0.2 (node.js v. 9.x), 2018-05-01 @ 22:21:08  
-    
-    Shut down  
-
-</ul>  
 ____  
 
+**Executable scripts**  
+
+**ewsdocker/debian-nodejs:9.5.3**  
+  
+    docker run -it \
+               --rm \
+               -v /etc/localtime:/etc/localtime:ro \
+               -v ${HOME}/.config/docker/debian-nodejs-9.5.3:/root \
+               -v ${HOME}/workspace-openjre-9.5.3:/workspace \
+               --name=debian-nodejs-9.5.3 \
+           ewsdocker/debian-nodejs:9.5.3
+
+Refer to the **[Command-line Interface](https://github.com/ewsdocker/debian-nodejs/wiki/CommandLineInterface) Wiki** page for details about how to connect to this container.
+
+____  
 [Home&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-nodejs/wiki)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Command-line Interface](https://github.com/ewsdocker/debian-nodejs/wiki/CommandLineInterface)  
