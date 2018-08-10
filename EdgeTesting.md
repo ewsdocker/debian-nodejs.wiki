@@ -9,7 +9,7 @@ Good luck.  Please remember that just because it is named **9.5.3** does **not**
 **ewsdocker/debian-nodejs:edge**  
 <ul>
 
-**photon-edge** is the **Docker** tag for the **GitHub** development version, and future **Docker** release tag, **9.5.3**.
+**edge** is the **Docker** tag for the **GitHub** development version, and future **Docker** release tag, **9.5.3**.
 
     docker pull ewsdocker/debian-nodejs:edge
     docker tag ewsdocker/debian-nodejs:edge ewsdocker/debian-nodejs:9.5.3
@@ -31,7 +31,7 @@ To create and run the container, run **Debian-Nodejs 9.5.3** from the _Programmi
     docker run -it \
                --rm \
                -v /etc/localtime:/etc/localtime:ro \
-               -v ${HOME}/workspace-openjre-9.5.3:/workspace \
+               -v ${HOME}/workspace-nodejs-9.5.3:/workspace \
                -v ${HOME}/.config/docker/debian-nodejs-9.5.3:/root \
                --name=debian-nodejs-9.5.3 \
            ewsdocker/debian-nodejs:9.5.3 /bin/bash  
