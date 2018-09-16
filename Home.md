@@ -1,4 +1,4 @@
-## ewsdocker/debian-nodejs
+## ewsdocker/debian-nodejs:9.5.4
 
 Dockerfile for the [Node.js](https://nodejs.org/) library in a Debian docker image.  
 
@@ -33,24 +33,16 @@ ____
     <tr><td colspan=4>&nbsp;</td></tr>
     <tr>
       <th><b>Edge</b></th>
+      <th>9.5.5</th>
+      <th>9.5.2</th>
+      <th>9.x</th>
+    </tr>
+    <tr>
+      <th><b>9.5.4</b></th>
       <th>9.5.4</th>
-      <th>9.5.1</th>
+      <th>9.5.2</th>
       <th>9.x</th>
     </tr>
-    <tr>
-      <th><b>9.5.3</b></th>
-      <th>9.5.3</th>
-      <th>9.5.0</th>
-      <th>9.x</th>
-    </tr>
-    <tr><td colspan=4>&nbsp;</td></tr>
-    <tr>
-      <th><b>0.0.3</b></th>
-      <th>0.0.3</th>
-      <th>3.0.9</th>
-      <th>9.x</th>
-    </tr>
-    <tr><td colspan=4>&nbsp;</td></tr>
   </tbody>
 </table>  
 
