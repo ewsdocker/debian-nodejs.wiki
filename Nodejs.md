@@ -2,10 +2,10 @@
 The [Node.js](https://nodejs.org/) package is provided by the **[NodeSource](https://github.com/nodesource/distributions) [Node.js](https://nodejs.org/) Binary Distributions**.  
 
 ____  
-## Installing the NodeSource Node.js 9.x package  
+## Installing the NodeSource Node.js 10.x package  
 The _apt package management_ direcotry is updated with the **[NodeSource](https://github.com/nodesource/distributions) [Node.js](https://nodejs.org/)** repository:  
 
-    curl -sL https://deb.nodesource.com/setup_9.x | sudo -E bash - 
+    curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash - 
     apt-get -y update 
     apt-get -y install nodejs build-essential  
 

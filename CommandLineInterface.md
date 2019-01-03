@@ -9,9 +9,9 @@ Once the container has been installed (only needs to be done one time for each r
                -v ${HOME}:/user \
                -it \
                --rm \
-               -v ${HOME}/.config/docker/debian-nodejs-9.5.4:/root \
-               --name=debian-nodejs-9.5.4 \
-           ewsdocker/debian-nodejs:9.5.4 /bin/bash  
+               -v ${HOME}/.config/docker/debian-nodejs-9.6.0:/root \
+               --name=debian-nodejs-9.6.0 \
+           ewsdocker/debian-nodejs:9.6.0 /bin/bash  
 
 **Note:** This is the same **Docker** _run_ command that would be executed using the application desktop, in the previous section.  
 

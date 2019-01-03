@@ -19,10 +19,23 @@ The following table shows the relationship between the **tag** name, **branch** 
   <tbody>
     <tr><td colspan=4>&nbsp;</td></tr>
     <tr>
+      <th><b>9.6.0</b></th>
+      <th>9.6.0</th>
+      <th>9.6.0</th>
+      <th>10.x</th>
+    </tr>
+    <tr>
       <th><b>Edge</b></th>
+      <th>9.6.1</th>
+      <th>9.6.1</th>
+      <th>10.x</th>
+    </tr>
+    <tr><td colspan=4>&nbsp;</td></tr>
+    <tr>
+      <th><b>9.5.5</b></th>
       <th>9.5.5</th>
-      <th>9.5.2</th>
-      <th>9.x</th>
+      <th>9.5.6</th>
+      <th>10.x</th>
     </tr>
     <tr>
       <th><b>9.5.4</b></th>
